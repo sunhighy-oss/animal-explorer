@@ -1,0 +1,93 @@
+{
+  "source_project": "phone-assistant/projects/animal-explorer",
+  "source_version": "0.35.0",
+  "source_version_code": 37,
+  "private_release_apk_sha256": "a2664b3d8858c4478af121d0e34a7e703fa528b8e9a1faf514bb58f1c893eb47",
+  "sources": [
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/ActivityVideoLibrary.java",
+      "sha256": "74231a0160dd80538c7e2a21f2262ad4228e4239f214b27379e3d3e6bad5619e",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/AnimalCatalog.java",
+      "sha256": "eaa54eff88d9cf0960845a9b35b040151040272e84fe34b7bf730154a3b679b2",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/AnimalGallery.java",
+      "sha256": "3cbf4f116d4fea9cc8b300219f69e144cb20a4062e55b91cb16b3c2448a1f324",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/AnimalView.java",
+      "sha256": "44f3232d973ddd0303595ada079c9bec092c38c8b429e10eb43187c6f4c853a6",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/ExplorationClock.java",
+      "sha256": "ecc838740c778dce7cc553eaf0ceedf1182efd195b365a242e21b87a9ee3796e",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/ExplorerCollections.java",
+      "sha256": "42c4607866cf7377b53ffc10810573b30b52b5b4ffe83f2fa9dc3c54b09eeff8",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/FindAnimalRound.java",
+      "sha256": "9be0ae6e9b5eb018f7192b77a991ff1bede38b596a77e841aeb741b1f20d0338",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/FindAnimalSequence.java",
+      "sha256": "6473a26cdeec1e511fe47b180b2236ec21aea4cea4b4464c27d991f41da69156",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/MainActivity.java",
+      "sha256": "3058af8f7e16f0ab45d9073c1f6e168b25b6b04057b245ea3f79ab959759ad90",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/MediaLibrary.java",
+      "sha256": "8be7154680423eb47e6f105e7f88760b5df0ad7152273e38e67966633427a276",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/ParentApprovals.java",
+      "sha256": "5116a78fc72a90966a5813bff8b85164815a9c3a4430dfb62c1be0a1beb293b0",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/SettingsBackup.java",
+      "sha256": "6a4feac34c4953863d1bb0574082700ef2fdfc8a9ff240a974454a96a0de7c36",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/VideoEntryState.java",
+      "sha256": "adb0f73b6f1eecee8173b4c75394056fd9047ceb68028d0e366dddaa152756f3",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/VideoPauseState.java",
+      "sha256": "6feb1f90f38e1b77bf17277024bbe9afb079aeea3d3766ee506068c3885f3071",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/java/local/animal/explorer/VideoPreviewRules.java",
+      "sha256": "04a1e2f09475184ddcb347c76f8b6f52aa4365b4460ebf01a3894bb0fd53f6a4",
+      "change": "unchanged"
+    },
+    {
+      "source": "android/app/src/main/res/values/styles.xml",
+      "sha256": "f4012063c6cd6649d94973dc225de1383573987f6e6c97105acff4a0c1c73998",
+      "change": "unchanged"
+    }
+  ],
+  "modified_files": [
+    "android/app/build.gradle",
+    "android/app/src/main/AndroidManifest.xml"
+  ],
+  "modification_reason": "Standalone build and separate application ID so the open-source build can coexist with the frozen personal installation. No private signing key or settings copied."
+}

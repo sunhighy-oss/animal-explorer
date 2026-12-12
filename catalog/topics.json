@@ -1,0 +1,19 @@
+[
+  {
+    "id": "underground",
+    "name": "地下动物",
+    "description": "地下生活、穴居或若虫在土中生活的动物；交叉专题，不替代所属类别。",
+    "members": [
+      "yellow_bellied_marmot",
+      "naked_mole_rat",
+      "american_toad",
+      "common_toad",
+      "natterjack_toad",
+      "red_wood_ant",
+      "mole_cricket",
+      "periodical_cicada",
+      "two_spotted_cricket",
+      "earthworm"
+    ]
+  }
+]

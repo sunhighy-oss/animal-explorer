@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "phase": "local_review_candidate",
+  "git_ref": "v0.35.0-oss1",
+  "target_repository": "sunhighy-oss/animal-explorer",
+  "public_url": null,
+  "publicly_published": false,
+  "private_baseline": {
+    "version": "0.35.0",
+    "catalog": 148,
+    "photos": 148,
+    "videos": 146,
+    "tests": 216,
+    "device_validation": "installation_startup_verified_and_user_reports_normal_not_all_scenarios_individually_verified"
+  },
+  "public_bundle": {
+    "catalog": 148,
+    "photos": 146,
+    "calls": 8,
+    "videos": 144,
+    "omitted_for_attribution_review": [
+      "sockeye_salmon",
+      "chinook_salmon"
+    ],
+    "missing_activity_video": [
+      "chinese_softshell_turtle",
+      "california_kingsnake"
+    ]
+  },
+  "public_validation": {
+    "version": "0.35.0-oss1",
+    "package": "local.animal.explorer.opensource",
+    "version_code": 37,
+    "photos": 146,
+    "videos": 144,
+    "calls": 8,
+    "java_model_tests": 16,
+    "distribution_tests": 6,
+    "total_tests": 22,
+    "tests": "passed",
+    "standalone_sdk_build": "passed",
+    "apk_metadata_and_signature": "passed",
+    "apk_sha256": "781dd61e038bc65911c44a9e0143526ff935638d059b3dba8cb3a54e05b9e6df",
+    "apk_mib": 188.27309131622314,
+    "certificate_sha256": "5285233ab76474493f36cda8a5557f3d648d91fcd646e63d879e80b5ad3caf96",
+    "original_signing_key_reused": false,
+    "min_sdk": 21,
+    "android_permissions": [],
+    "phone_installation": "not_performed",
+    "github_actions": "not_run",
+    "clean_clone": "pending"
+  },
+  "runtime_package": "local.animal.explorer.opensource",
+  "media_attribution": "media/ATTRIBUTION.json",
+  "youtube": {
+    "episode_id": "AE01",
+    "public_url": null
+  },
+  "no_private_data": true,
+  "github_actions_result": "not_run"
+}

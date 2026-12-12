@@ -1,0 +1,15 @@
+build/
+dist/
+.gradle/
+android/.gradle/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store

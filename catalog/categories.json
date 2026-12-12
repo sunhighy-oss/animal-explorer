@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mammals",
+    "name": "哺乳动物",
+    "child_name": "哺乳动物"
+  },
+  {
+    "id": "birds",
+    "name": "鸟类",
+    "child_name": "鸟类"
+  },
+  {
+    "id": "reptiles",
+    "name": "爬行动物",
+    "child_name": "爬行动物"
+  },
+  {
+    "id": "amphibians",
+    "name": "两栖动物",
+    "child_name": "两栖动物"
+  },
+  {
+    "id": "fish",
+    "name": "鱼类",
+    "child_name": "鱼类"
+  },
+  {
+    "id": "insects",
+    "name": "昆虫",
+    "child_name": "昆虫"
+  },
+  {
+    "id": "other_invertebrates",
+    "name": "其他无脊椎动物",
+    "child_name": "其他无脊椎动物"
+  }
+]

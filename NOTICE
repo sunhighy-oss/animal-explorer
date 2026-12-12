@@ -1,0 +1,11 @@
+Animal Explorer / 动物大探索
+Copyright 2026 Animal Explorer contributors.
+
+Android runtime adapted from the author-provided phone-assistant animal-explorer
+phase-one release 0.35.0. The original private installation remains frozen.
+New standalone distribution uses applicationId local.animal.explorer.opensource.
+Code and new documentation: Apache-2.0. Bundled third-party photos, sounds and
+videos retain their individual original licenses. See media/ATTRIBUTION.json
+and media/ATTRIBUTION.md. No license or authorship is claimed over those media.
+No private signing key, device identifier, user export, raw conversation or
+reference-project source code is included.
