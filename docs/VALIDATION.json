@@ -19,5 +19,7 @@
   "android_permissions": [],
   "phone_installation": "not_performed",
   "github_actions": "not_run",
-  "clean_clone": "pending"
+  "clean_clone": "passed",
+  "clean_clone_code_commit": "9fb397c9df8872b434cfeb6917938d21400e8593",
+  "clean_clone_tests": 22
 }

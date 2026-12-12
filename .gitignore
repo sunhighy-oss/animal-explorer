@@ -13,3 +13,9 @@ android/local.properties
 __pycache__/
 *.pyc
 .DS_Store
+.local/
+user-data/
+device-results/
+originals/
+*设置备份*.txt
+*.aiff
