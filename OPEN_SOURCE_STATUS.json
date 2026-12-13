@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "phase": "local_review_candidate",
+  "phase": "published",
   "git_ref": "v0.35.0-oss1",
   "target_repository": "sunhighy-oss/animal-explorer",
-  "public_url": null,
-  "publicly_published": false,
+  "public_url": "https://github.com/sunhighy-oss/animal-explorer",
+  "publicly_published": true,
   "private_baseline": {
     "version": "0.35.0",
     "catalog": 148,
@@ -59,11 +59,14 @@
     "public_url": null
   },
   "no_private_data": true,
-  "github_actions_result": "not_run",
+  "github_actions_result": "not_verified",
   "editorial_update": {
     "date": "2026-12-13",
     "background": "creator grandfather, AI development partner, family trial observation and gradual sharing of DIY experiences/code",
     "code_and_media_changed": false,
     "old_tag_unchanged": true
-  }
+  },
+  "published_tag": "v0.35.0-oss1",
+  "published_tag_commit": "64c2ed1cbe4a4a216564e0afa725834719a78437",
+  "published_at": "2026-12-13T05:00:44.410922+00:00"
 }
