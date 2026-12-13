@@ -59,5 +59,11 @@
     "public_url": null
   },
   "no_private_data": true,
-  "github_actions_result": "not_run"
+  "github_actions_result": "not_run",
+  "editorial_update": {
+    "date": "2026-12-13",
+    "background": "creator grandfather, AI development partner, family trial observation and gradual sharing of DIY experiences/code",
+    "code_and_media_changed": false,
+    "old_tag_unchanged": true
+  }
 }
